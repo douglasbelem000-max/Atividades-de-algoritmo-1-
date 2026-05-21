@@ -1,0 +1,15 @@
+programa
+{
+	funcao inicio ()
+	{
+		real n , soma=0,media
+		para(inteiro i = 1; i <= 5; i++)
+		{
+escreva("digite um número \n")
+leia(n)
+soma = soma + n
+		}media = soma/5
+		escreva("media:",media)
+		
+	}
+}

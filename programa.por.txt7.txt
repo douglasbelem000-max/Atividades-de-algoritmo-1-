@@ -1,0 +1,11 @@
+programa
+{
+	funcao inicio ()
+	{
+	inteiro indade = 20	
+	real altura = 1.75
+	cadeia nome = "A"
+	logico trabalho = verdadeiro
+	escreva(indade,"\n", altura,"\n",nome,"\n",trabalho)
+	}
+}

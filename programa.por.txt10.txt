@@ -1,0 +1,9 @@
+programa {
+    inclua biblioteca Matematica --> mat
+
+    funcao inicio() {
+    	
+        escreva("raiz de 144:",mat.raiz(144),"\n")
+        escreva("2^8: ", mat.potencia(2, 8))
+    }
+}

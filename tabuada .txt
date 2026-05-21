@@ -1,0 +1,21 @@
+programa
+{
+	funcao inicio ()
+	{//entrada
+	inteiro numero, c, resultado
+	escreva("digite um número:")
+	leia(numero)
+	escreva("tabuada do número","\n")
+	// contador
+   	para(c  = 1;c<= 10; c = c+1)
+    {//processamento
+    resultado = numero * c
+    //resultado por linha 
+    escreva(numero,"x",c,"=", resultado,"\n")}
+    escreva("----------\n")
+			
+		}
+		
+		
+	}
+}

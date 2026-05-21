@@ -1,0 +1,9 @@
+programa
+{
+	funcao inicio ()
+	{
+	escreva("bem vindo\n")
+	escreva("programa inciando\n")
+	escreva("carregando...\n")
+	}
+}

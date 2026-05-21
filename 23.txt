@@ -1,0 +1,22 @@
+programa
+{
+	funcao inicio ()
+	{inteiro opcao
+	leia(opcao)
+	escolha (opcao){
+		caso 1:
+		escreva("novo jogo")
+		pare
+		caso 2 : 
+		escreva ("carregar jogo ")
+		caso 3 :
+		escreva("sair")
+		pare
+		caso contrario:
+		escreva("opcao invalida")
+		pare
+	}
+		
+		
+	}
+}

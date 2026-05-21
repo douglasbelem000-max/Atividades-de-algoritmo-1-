@@ -1,0 +1,11 @@
+programa
+{
+	funcao inicio ()
+	{
+		inteiro A = 10
+		inteiro B = 3
+		escreva("divisão \n",A/B,"\n")
+		escreva("resto \n", A%B,"\n")
+		
+	}
+}

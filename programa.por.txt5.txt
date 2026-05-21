@@ -1,0 +1,15 @@
+programa
+{
+	funcao inicio ()
+	{
+	
+        inteiro i = 10
+        real r = 5.9
+        cadeia c = "Douglas"
+        caracter ch = 'D'
+        logico l = verdadeiro
+
+        escreva(i, "\n", r, "\n", c, "\n", ch, "\n", l)
+    }
+}
+	

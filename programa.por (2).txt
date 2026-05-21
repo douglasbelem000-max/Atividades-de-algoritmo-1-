@@ -1,0 +1,19 @@
+programa
+{
+	funcao inicio ()
+	{inteiro ano, idade
+	inteiro anoAtual = 2026
+	escreva("digite o ano em que você nasceu\n")
+	leia(ano)
+	idade = anoAtual - ano
+	se (idade >=16){
+		escreva("pode votar")}
+		senao 
+		{escreva("não pode votar\n")
+		escreva("sua idade:",idade)
+			
+	}
+		
+		
+	}
+}

@@ -1,0 +1,27 @@
+programa {
+    funcao inicio() {
+
+        inteiro segredo=42
+        inteiro chute=0
+
+        enquanto(chute != segredo){
+
+            escreva("Digite um número: ")
+            leia(chute)
+
+            se(chute > segredo){
+
+                escreva("Muito alto\n")
+
+            } senao se(chute < segredo){
+
+                escreva("Muito baixo\n")
+
+            }
+
+        }
+
+        escreva("Parabéns! Você acertou!")
+
+    }
+}	}

@@ -1,0 +1,10 @@
+programa
+{
+	funcao inicio ()
+	{ real valor,novo
+	leia(valor)
+	novo = valor * 0.85
+	escreva("novo valor\n", novo)
+		
+	}
+}

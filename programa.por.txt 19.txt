@@ -1,0 +1,16 @@
+programa
+{
+	funcao inicio ()
+	{inteiro idade 
+	escreva("escreva sua idade \n")
+	leia(idade)
+    se (idade >=18)
+    {
+    	escreva("maior idade")
+    	}senao {
+    		escreva("menor de idade")
+    		
+    	}
+    }
+	}
+}

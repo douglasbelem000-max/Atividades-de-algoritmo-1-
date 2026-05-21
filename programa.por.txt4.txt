@@ -1,0 +1,11 @@
+programa
+{
+	funcao inicio ()
+	{
+	escreva("peguei duas fatias de pao de forma\n")
+	escreva("usando uma colher passe manteiga\n")
+	escreva("depois coloquei queijo e presunto\n")
+	escreva("e pronto\n")
+    
+	}
+}
